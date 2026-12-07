@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:15:28.981132+00:00",
+  "generated_at": "2026-12-07T13:52:54.657671+00:00",
   "policy_version": 3,
   "publication_threshold": 27,
   "source_report": [
@@ -13,13 +13,13 @@
       "id": "premier-league",
       "url": "https://sportsevents365.com/dock/competition/premier-league",
       "http": 200,
-      "candidates": 12
+      "candidates": 15
     },
     {
       "id": "la-liga",
       "url": "https://sportsevents365.com/dock/competition/la-liga",
       "http": 200,
-      "candidates": 12
+      "candidates": 15
     },
     {
       "id": "champions-league",
@@ -31,25 +31,25 @@
       "id": "serie-a",
       "url": "https://sportsevents365.com/dock/competition/serie-a",
       "http": 200,
-      "candidates": 10
+      "candidates": 11
     },
     {
       "id": "bundesliga",
       "url": "https://sportsevents365.com/dock/competition/bundesliga",
       "http": 200,
-      "candidates": 11
+      "candidates": 13
     },
     {
       "id": "ligue-1",
       "url": "https://sportsevents365.com/dock/competition/french-ligue-1",
       "http": 200,
-      "candidates": 12
+      "candidates": 13
     },
     {
       "id": "saudi-arabia",
       "url": "https://sportsevents365.com/events/country/1143",
       "http": 200,
-      "candidates": 6
+      "candidates": 4
     },
     {
       "id": "formula-one",
@@ -58,8 +58,8 @@
       "candidates": 2
     }
   ],
-  "candidate_count": 95,
-  "recommended_count": 13,
+  "candidate_count": 102,
+  "recommended_count": 25,
   "top_recommendations": [
     {
       "event_id": "393831",
@@ -77,7 +77,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Brentford vs Newcastle United London, England - Brentford Community Stadium (Gtech) Sat, 19 Dec 2026 12:30 From USD $ 272",
+      "context_preview": "English Premier League (Football (Soccer)) Brentford vs Newcastle United London, England - Brentford Community Stadium (Gtech) Sat, 19 Dec 2026 12:30 Only a few tickets left From USD $ 365",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -106,6 +106,90 @@
         "IE"
       ],
       "context_preview": "English Premier League (Football (Soccer)) Manchester City vs Hull City Manchester, England - Etihad Stadium Sat, 19 Dec 2026 15:00 From USD $ 128",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 5,
+        "affiliate_readiness": 4,
+        "geo_fit": 5,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 29,
+      "recommended": true
+    },
+    {
+      "event_id": "393063",
+      "title": "English Premier League (Football (Soccer)) Leeds United vs Fulham FC Leeds, England - Elland Road Sat, 19 Dec 2026 15:00",
+      "event_date": "2026-12-19T15:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/393063",
+      "source_group": "premier-league",
+      "source_geo": "GB",
+      "target_markets": [
+        "GB",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM",
+        "IE"
+      ],
+      "context_preview": "English Premier League (Football (Soccer)) Leeds United vs Fulham FC Leeds, England - Elland Road Sat, 19 Dec 2026 15:00 Only a few tickets left From USD $ 209",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 5,
+        "affiliate_readiness": 4,
+        "geo_fit": 5,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 29,
+      "recommended": true
+    },
+    {
+      "event_id": "393829",
+      "title": "English Premier League (Football (Soccer)) A.F.C. Bournemouth vs Coventry City Bournemouth, England - Dean Court (Vitality Stadium) Sat, 19 Dec 2026 15:00",
+      "event_date": "2026-12-19T15:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/393829",
+      "source_group": "premier-league",
+      "source_geo": "GB",
+      "target_markets": [
+        "GB",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM",
+        "IE"
+      ],
+      "context_preview": "English Premier League (Football (Soccer)) A.F.C. Bournemouth vs Coventry City Bournemouth, England - Dean Court (Vitality Stadium) Sat, 19 Dec 2026 15:00 Only a few tickets left From USD $ 367",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 5,
+        "affiliate_readiness": 4,
+        "geo_fit": 5,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 29,
+      "recommended": true
+    },
+    {
+      "event_id": "393837",
+      "title": "English Premier League (Football (Soccer)) Nottingham Forest vs Everton FC Nottingham, England - City Ground Sat, 19 Dec 2026 15:00",
+      "event_date": "2026-12-19T15:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/393837",
+      "source_group": "premier-league",
+      "source_geo": "GB",
+      "target_markets": [
+        "GB",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM",
+        "IE"
+      ],
+      "context_preview": "English Premier League (Football (Soccer)) Nottingham Forest vs Everton FC Nottingham, England - City Ground Sat, 19 Dec 2026 15:00 Only a few tickets left From USD $ 703",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -267,7 +351,63 @@
         "KW",
         "OM"
       ],
-      "context_preview": "German Bundesliga (Football (Soccer)) Bayern Munich vs Werder Bremen Munich, Germany - Allianz Arena Fri, 18 Dec 2026 20:30 From USD $ 157",
+      "context_preview": "German Bundesliga (Football (Soccer)) Bayern Munich vs Werder Bremen Munich, Germany - Allianz Arena Fri, 18 Dec 2026 20:30 From USD $ 152",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
+      "event_id": "391675",
+      "title": "Italian Serie A (Football (Soccer)) US Lecce vs Inter Lecce, Italy - Stadio Via del Mare Fri, 18 Dec 2026 20:45",
+      "event_date": "2026-12-18T20:45:00+00:00",
+      "source_url": "https://sportsevents365.com/event/391675",
+      "source_group": "serie-a",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "Italian Serie A (Football (Soccer)) US Lecce vs Inter Lecce, Italy - Stadio Via del Mare Fri, 18 Dec 2026 20:45 From USD $ 244",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
+      "event_id": "395418",
+      "title": "Spanish La Liga (Football (Soccer)) Sevilla FC vs Racing Santander Seville, Spain - Estadio Ramon Sanchez Pizjuan Sat, 19 Dec 2026 14:00",
+      "event_date": "2026-12-19T14:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/395418",
+      "source_group": "la-liga",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "Spanish La Liga (Football (Soccer)) Sevilla FC vs Racing Santander Seville, Spain - Estadio Ramon Sanchez Pizjuan Sat, 19 Dec 2026 14:00 From USD $ 88",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -336,6 +476,118 @@
       "recommended": true
     },
     {
+      "event_id": "395791",
+      "title": "German Bundesliga (Football (Soccer)) FSV Mainz vs FC Koln Mainz, Germany - Mewa Arena (ex Opel arena) Sat, 19 Dec 2026 15:30",
+      "event_date": "2026-12-19T15:30:00+00:00",
+      "source_url": "https://sportsevents365.com/event/395791",
+      "source_group": "bundesliga",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "German Bundesliga (Football (Soccer)) FSV Mainz vs FC Koln Mainz, Germany - Mewa Arena (ex Opel arena) Sat, 19 Dec 2026 15:30 From USD $ 112",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
+      "event_id": "395419",
+      "title": "Spanish La Liga (Football (Soccer)) Valencia CF vs RCD Espanyol Valencia, Spain - Estadio Mestalla Sat, 19 Dec 2026 16:15",
+      "event_date": "2026-12-19T16:15:00+00:00",
+      "source_url": "https://sportsevents365.com/event/395419",
+      "source_group": "la-liga",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "Spanish La Liga (Football (Soccer)) Valencia CF vs RCD Espanyol Valencia, Spain - Estadio Mestalla Sat, 19 Dec 2026 16:15 Only a few tickets left From USD $ 219",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
+      "event_id": "395416",
+      "title": "Spanish La Liga (Football (Soccer)) CA Osasuna vs Villarreal FC Pamplona, Spain - El Sadar Stadium Sat, 19 Dec 2026 18:30",
+      "event_date": "2026-12-19T18:30:00+00:00",
+      "source_url": "https://sportsevents365.com/event/395416",
+      "source_group": "la-liga",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "Spanish La Liga (Football (Soccer)) CA Osasuna vs Villarreal FC Pamplona, Spain - El Sadar Stadium Sat, 19 Dec 2026 18:30 From USD $ 80",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
+      "event_id": "395792",
+      "title": "German Bundesliga (Football (Soccer)) RB Leipzig vs Borussia Dortmund Leipzig, Germany - Red Bull Arena (Leipzig) Sat, 19 Dec 2026 18:30",
+      "event_date": "2026-12-19T18:30:00+00:00",
+      "source_url": "https://sportsevents365.com/event/395792",
+      "source_group": "bundesliga",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "German Bundesliga (Football (Soccer)) RB Leipzig vs Borussia Dortmund Leipzig, Germany - Red Bull Arena (Leipzig) Sat, 19 Dec 2026 18:30 From USD $ 128",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
       "event_id": "392282",
       "title": "French Ligue 1 (Football (Soccer)) FC Lorient vs AJ Auxerre Lorient, France - Stade du Moustoir-Yves Allainmat Sat, 02 Jan 2027 21:00",
       "event_date": "2027-01-02T21:00:00+00:00",
@@ -380,6 +632,90 @@
         "OM"
       ],
       "context_preview": "French Ligue 1 (Football (Soccer)) AS Monaco ( ASM ) vs OGC Nice Monaco, France - Stade Louis II Sat, 02 Jan 2027 21:00 Only a few tickets left From USD $ 111",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
+      "event_id": "392284",
+      "title": "French Ligue 1 (Football (Soccer)) Paris FC vs Le Havre Paris, France - Stade Jean Bouin Sat, 02 Jan 2027 21:00",
+      "event_date": "2027-01-02T21:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/392284",
+      "source_group": "ligue-1",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "French Ligue 1 (Football (Soccer)) Paris FC vs Le Havre Paris, France - Stade Jean Bouin Sat, 02 Jan 2027 21:00 From USD $ 48",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
+      "event_id": "392285",
+      "title": "French Ligue 1 (Football (Soccer)) Toulouse FC ( TFC ) vs Angers SCO Toulouse, France - Stadium Municipal Sat, 02 Jan 2027 21:00",
+      "event_date": "2027-01-02T21:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/392285",
+      "source_group": "ligue-1",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "French Ligue 1 (Football (Soccer)) Toulouse FC ( TFC ) vs Angers SCO Toulouse, France - Stadium Municipal Sat, 02 Jan 2027 21:00 From USD $ 64",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
+      "event_id": "392286",
+      "title": "French Ligue 1 (Football (Soccer)) Troyes vs Stade Rennais F.C Troyes, France - Stade de l'Aube Sat, 02 Jan 2027 21:00",
+      "event_date": "2027-01-02T21:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/392286",
+      "source_group": "ligue-1",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "French Ligue 1 (Football (Soccer)) Troyes vs Stade Rennais F.C Troyes, France - Stade de l'Aube Sat, 02 Jan 2027 21:00 From USD $ 63",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -437,7 +773,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Brentford vs Newcastle United London, England - Brentford Community Stadium (Gtech) Sat, 19 Dec 2026 12:30 From USD $ 272",
+      "context_preview": "English Premier League (Football (Soccer)) Brentford vs Newcastle United London, England - Brentford Community Stadium (Gtech) Sat, 19 Dec 2026 12:30 Only a few tickets left From USD $ 365",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -466,6 +802,90 @@
         "IE"
       ],
       "context_preview": "English Premier League (Football (Soccer)) Manchester City vs Hull City Manchester, England - Etihad Stadium Sat, 19 Dec 2026 15:00 From USD $ 128",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 5,
+        "affiliate_readiness": 4,
+        "geo_fit": 5,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 29,
+      "recommended": true
+    },
+    {
+      "event_id": "393063",
+      "title": "English Premier League (Football (Soccer)) Leeds United vs Fulham FC Leeds, England - Elland Road Sat, 19 Dec 2026 15:00",
+      "event_date": "2026-12-19T15:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/393063",
+      "source_group": "premier-league",
+      "source_geo": "GB",
+      "target_markets": [
+        "GB",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM",
+        "IE"
+      ],
+      "context_preview": "English Premier League (Football (Soccer)) Leeds United vs Fulham FC Leeds, England - Elland Road Sat, 19 Dec 2026 15:00 Only a few tickets left From USD $ 209",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 5,
+        "affiliate_readiness": 4,
+        "geo_fit": 5,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 29,
+      "recommended": true
+    },
+    {
+      "event_id": "393829",
+      "title": "English Premier League (Football (Soccer)) A.F.C. Bournemouth vs Coventry City Bournemouth, England - Dean Court (Vitality Stadium) Sat, 19 Dec 2026 15:00",
+      "event_date": "2026-12-19T15:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/393829",
+      "source_group": "premier-league",
+      "source_geo": "GB",
+      "target_markets": [
+        "GB",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM",
+        "IE"
+      ],
+      "context_preview": "English Premier League (Football (Soccer)) A.F.C. Bournemouth vs Coventry City Bournemouth, England - Dean Court (Vitality Stadium) Sat, 19 Dec 2026 15:00 Only a few tickets left From USD $ 367",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 5,
+        "affiliate_readiness": 4,
+        "geo_fit": 5,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 29,
+      "recommended": true
+    },
+    {
+      "event_id": "393837",
+      "title": "English Premier League (Football (Soccer)) Nottingham Forest vs Everton FC Nottingham, England - City Ground Sat, 19 Dec 2026 15:00",
+      "event_date": "2026-12-19T15:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/393837",
+      "source_group": "premier-league",
+      "source_geo": "GB",
+      "target_markets": [
+        "GB",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM",
+        "IE"
+      ],
+      "context_preview": "English Premier League (Football (Soccer)) Nottingham Forest vs Everton FC Nottingham, England - City Ground Sat, 19 Dec 2026 15:00 Only a few tickets left From USD $ 703",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -627,7 +1047,63 @@
         "KW",
         "OM"
       ],
-      "context_preview": "German Bundesliga (Football (Soccer)) Bayern Munich vs Werder Bremen Munich, Germany - Allianz Arena Fri, 18 Dec 2026 20:30 From USD $ 157",
+      "context_preview": "German Bundesliga (Football (Soccer)) Bayern Munich vs Werder Bremen Munich, Germany - Allianz Arena Fri, 18 Dec 2026 20:30 From USD $ 152",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
+      "event_id": "391675",
+      "title": "Italian Serie A (Football (Soccer)) US Lecce vs Inter Lecce, Italy - Stadio Via del Mare Fri, 18 Dec 2026 20:45",
+      "event_date": "2026-12-18T20:45:00+00:00",
+      "source_url": "https://sportsevents365.com/event/391675",
+      "source_group": "serie-a",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "Italian Serie A (Football (Soccer)) US Lecce vs Inter Lecce, Italy - Stadio Via del Mare Fri, 18 Dec 2026 20:45 From USD $ 244",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
+      "event_id": "395418",
+      "title": "Spanish La Liga (Football (Soccer)) Sevilla FC vs Racing Santander Seville, Spain - Estadio Ramon Sanchez Pizjuan Sat, 19 Dec 2026 14:00",
+      "event_date": "2026-12-19T14:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/395418",
+      "source_group": "la-liga",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "Spanish La Liga (Football (Soccer)) Sevilla FC vs Racing Santander Seville, Spain - Estadio Ramon Sanchez Pizjuan Sat, 19 Dec 2026 14:00 From USD $ 88",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -696,6 +1172,118 @@
       "recommended": true
     },
     {
+      "event_id": "395791",
+      "title": "German Bundesliga (Football (Soccer)) FSV Mainz vs FC Koln Mainz, Germany - Mewa Arena (ex Opel arena) Sat, 19 Dec 2026 15:30",
+      "event_date": "2026-12-19T15:30:00+00:00",
+      "source_url": "https://sportsevents365.com/event/395791",
+      "source_group": "bundesliga",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "German Bundesliga (Football (Soccer)) FSV Mainz vs FC Koln Mainz, Germany - Mewa Arena (ex Opel arena) Sat, 19 Dec 2026 15:30 From USD $ 112",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
+      "event_id": "395419",
+      "title": "Spanish La Liga (Football (Soccer)) Valencia CF vs RCD Espanyol Valencia, Spain - Estadio Mestalla Sat, 19 Dec 2026 16:15",
+      "event_date": "2026-12-19T16:15:00+00:00",
+      "source_url": "https://sportsevents365.com/event/395419",
+      "source_group": "la-liga",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "Spanish La Liga (Football (Soccer)) Valencia CF vs RCD Espanyol Valencia, Spain - Estadio Mestalla Sat, 19 Dec 2026 16:15 Only a few tickets left From USD $ 219",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
+      "event_id": "395416",
+      "title": "Spanish La Liga (Football (Soccer)) CA Osasuna vs Villarreal FC Pamplona, Spain - El Sadar Stadium Sat, 19 Dec 2026 18:30",
+      "event_date": "2026-12-19T18:30:00+00:00",
+      "source_url": "https://sportsevents365.com/event/395416",
+      "source_group": "la-liga",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "Spanish La Liga (Football (Soccer)) CA Osasuna vs Villarreal FC Pamplona, Spain - El Sadar Stadium Sat, 19 Dec 2026 18:30 From USD $ 80",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
+      "event_id": "395792",
+      "title": "German Bundesliga (Football (Soccer)) RB Leipzig vs Borussia Dortmund Leipzig, Germany - Red Bull Arena (Leipzig) Sat, 19 Dec 2026 18:30",
+      "event_date": "2026-12-19T18:30:00+00:00",
+      "source_url": "https://sportsevents365.com/event/395792",
+      "source_group": "bundesliga",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "German Bundesliga (Football (Soccer)) RB Leipzig vs Borussia Dortmund Leipzig, Germany - Red Bull Arena (Leipzig) Sat, 19 Dec 2026 18:30 From USD $ 128",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
       "event_id": "392282",
       "title": "French Ligue 1 (Football (Soccer)) FC Lorient vs AJ Auxerre Lorient, France - Stade du Moustoir-Yves Allainmat Sat, 02 Jan 2027 21:00",
       "event_date": "2027-01-02T21:00:00+00:00",
@@ -752,6 +1340,90 @@
       "recommended": true
     },
     {
+      "event_id": "392284",
+      "title": "French Ligue 1 (Football (Soccer)) Paris FC vs Le Havre Paris, France - Stade Jean Bouin Sat, 02 Jan 2027 21:00",
+      "event_date": "2027-01-02T21:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/392284",
+      "source_group": "ligue-1",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "French Ligue 1 (Football (Soccer)) Paris FC vs Le Havre Paris, France - Stade Jean Bouin Sat, 02 Jan 2027 21:00 From USD $ 48",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
+      "event_id": "392285",
+      "title": "French Ligue 1 (Football (Soccer)) Toulouse FC ( TFC ) vs Angers SCO Toulouse, France - Stadium Municipal Sat, 02 Jan 2027 21:00",
+      "event_date": "2027-01-02T21:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/392285",
+      "source_group": "ligue-1",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "French Ligue 1 (Football (Soccer)) Toulouse FC ( TFC ) vs Angers SCO Toulouse, France - Stadium Municipal Sat, 02 Jan 2027 21:00 From USD $ 64",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
+      "event_id": "392286",
+      "title": "French Ligue 1 (Football (Soccer)) Troyes vs Stade Rennais F.C Troyes, France - Stade de l'Aube Sat, 02 Jan 2027 21:00",
+      "event_date": "2027-01-02T21:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/392286",
+      "source_group": "ligue-1",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "French Ligue 1 (Football (Soccer)) Troyes vs Stade Rennais F.C Troyes, France - Stade de l'Aube Sat, 02 Jan 2027 21:00 From USD $ 63",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 27,
+      "recommended": true
+    },
+    {
       "event_id": "399236",
       "title": "Football (Soccer) Champions League Final: To be decided vs To be decided UEFA Champions League Estadio Metropolitano Madrid Madrid, Spain Sat, 05 Jun 2027",
       "event_date": "2027-06-05T00:00:00+00:00",
@@ -778,58 +1450,6 @@
       },
       "total_score": 27,
       "recommended": true
-    },
-    {
-      "event_id": "409931",
-      "title": "AFC Champions League Elite (Football (Soccer)) Al-Hilal FC vs Al Ain FC Riyadh, Saudi Arabia - Kingdom Arena Mon, 07 Dec 2026 19:00",
-      "event_date": "2026-12-07T19:00:00+00:00",
-      "source_url": "https://sportsevents365.com/event/409931",
-      "source_group": "saudi-arabia",
-      "source_geo": "SA",
-      "target_markets": [
-        "SA",
-        "AE",
-        "QA",
-        "KW",
-        "OM"
-      ],
-      "context_preview": "AFC Champions League Elite (Football (Soccer)) Al-Hilal FC vs Al Ain FC Riyadh, Saudi Arabia - Kingdom Arena Mon, 07 Dec 2026 19:00 Only a few tickets left From USD $ 132",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 5,
-        "affiliate_readiness": 4,
-        "geo_fit": 5,
-        "visual_potential": 5,
-        "freshness": 2
-      },
-      "total_score": 26,
-      "recommended": false
-    },
-    {
-      "event_id": "409934",
-      "title": "AFC Champions League Elite (Football (Soccer)) Al Qadsiah vs Al Shammal Dammam, Saudi Arabia - Prince Mohamed bin Fahd Stadium Mon, 07 Dec 2026 19:00",
-      "event_date": "2026-12-07T19:00:00+00:00",
-      "source_url": "https://sportsevents365.com/event/409934",
-      "source_group": "saudi-arabia",
-      "source_geo": "SA",
-      "target_markets": [
-        "SA",
-        "AE",
-        "QA",
-        "KW",
-        "OM"
-      ],
-      "context_preview": "AFC Champions League Elite (Football (Soccer)) Al Qadsiah vs Al Shammal Dammam, Saudi Arabia - Prince Mohamed bin Fahd Stadium Mon, 07 Dec 2026 19:00 Only a few tickets left From USD $ 108",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 5,
-        "affiliate_readiness": 4,
-        "geo_fit": 5,
-        "visual_potential": 5,
-        "freshness": 2
-      },
-      "total_score": 26,
-      "recommended": false
     },
     {
       "event_id": "402363",
@@ -901,7 +1521,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Aston Villa vs Paris SG Birmingham, England - Villa Park Tue, 08 Dec 2026 20:00 From USD $ 84",
+      "context_preview": "UEFA Champions League (Football (Soccer)) Aston Villa vs Paris SG Birmingham, England - Villa Park Tue, 08 Dec 2026 20:00 From USD $ 129",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -929,7 +1549,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Manchester United vs RB Leipzig Manchester, England - Old Trafford Tue, 08 Dec 2026 20:00 From USD $ 104",
+      "context_preview": "UEFA Champions League (Football (Soccer)) Manchester United vs RB Leipzig Manchester, England - Old Trafford Tue, 08 Dec 2026 20:00 From USD $ 110",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -957,7 +1577,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Arsenal vs Real Madrid London, England - Emirates Stadium Wed, 09 Dec 2026 20:00 From USD $ 493",
+      "context_preview": "UEFA Champions League (Football (Soccer)) Arsenal vs Real Madrid London, England - Emirates Stadium Wed, 09 Dec 2026 20:00 From USD $ 451",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -985,7 +1605,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Liverpool vs FC Porto Liverpool, England - Anfield Wed, 09 Dec 2026 20:00 From USD $ 177",
+      "context_preview": "UEFA Champions League (Football (Soccer)) Liverpool vs FC Porto Liverpool, England - Anfield Wed, 09 Dec 2026 20:00 From USD $ 220",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1013,7 +1633,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Liverpool vs Leeds United Liverpool, England - Anfield Sat, 12 Dec 2026 15:00 From USD $ 264",
+      "context_preview": "English Premier League (Football (Soccer)) Liverpool vs Leeds United Liverpool, England - Anfield Sat, 12 Dec 2026 15:00 From USD $ 257",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1069,7 +1689,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Ipswich Town vs Newcastle United Ipswich, England - Portman Road Sat, 12 Dec 2026 15:00 From USD $ 366",
+      "context_preview": "English Premier League (Football (Soccer)) Ipswich Town vs Newcastle United Ipswich, England - Portman Road Sat, 12 Dec 2026 15:00 From USD $ 367",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1151,7 +1771,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Arsenal vs A.F.C. Bournemouth London, England - Emirates Stadium Sun, 13 Dec 2026 14:00 From USD $ 176",
+      "context_preview": "English Premier League (Football (Soccer)) Arsenal vs A.F.C. Bournemouth London, England - Emirates Stadium Sun, 13 Dec 2026 14:00 From USD $ 172",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1207,7 +1827,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Sunderland AFC vs Nottingham Forest Sunderland, England - Stadium of Light Sun, 13 Dec 2026 14:00 Only a few tickets left From USD $ 91",
+      "context_preview": "English Premier League (Football (Soccer)) Sunderland AFC vs Nottingham Forest Sunderland, England - Stadium of Light Sun, 13 Dec 2026 14:00 Only a few tickets left From USD $ 71",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1263,7 +1883,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Crystal Palace vs Manchester United London, England - Selhurst Park Sun, 13 Dec 2026 19:00 From USD $ 159",
+      "context_preview": "English Premier League (Football (Soccer)) Crystal Palace vs Manchester United London, England - Selhurst Park Sun, 13 Dec 2026 19:00 From USD $ 157",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1357,7 +1977,7 @@
       "target_markets": [
         "GLOBAL"
       ],
-      "context_preview": "Formula 1 (Car Racing) Gulf Air Bahrain Grand Prix: The date & time are not final! Sakhir, Bahrain - Bahrain International Circuit Sun, 14 Mar 2027 18:00 From USD $ 199",
+      "context_preview": "Formula 1 (Car Racing) Gulf Air Bahrain Grand Prix: The date & time are not final! Sakhir, Bahrain - Bahrain International Circuit Sun, 14 Mar 2027 18:00 Only a few tickets left From USD $ 787",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1385,7 +2005,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Villarreal FC vs Sabah FC Villarreal, Spain - Estadio de la Cerámica Tue, 08 Dec 2026 18:45 Only a few tickets left From USD $ 959",
+      "context_preview": "UEFA Champions League (Football (Soccer)) Villarreal FC vs Sabah FC Villarreal, Spain - Estadio de la Cerámica Tue, 08 Dec 2026 18:45 Only a few tickets left From USD $ 960",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1413,7 +2033,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) SSC Napoli vs Club Brugge Naples, Italy - Stadio Diego Armando Maradona Tue, 08 Dec 2026 21:00 From USD $ 53",
+      "context_preview": "UEFA Champions League (Football (Soccer)) SSC Napoli vs Club Brugge Naples, Italy - Stadio Diego Armando Maradona Tue, 08 Dec 2026 21:00 From USD $ 38",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1441,7 +2061,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) AS Roma vs Sporting Club Portugal (Lisbon) Rome, Italy - Stadio Olimpico (Roma) Tue, 08 Dec 2026 21:00 From USD $ 114",
+      "context_preview": "UEFA Champions League (Football (Soccer)) AS Roma vs Sporting Club Portugal (Lisbon) Rome, Italy - Stadio Olimpico (Roma) Tue, 08 Dec 2026 21:00 From USD $ 110",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1469,7 +2089,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Bayern Munich vs Slavia Prague Munich, Germany - Allianz Arena Tue, 08 Dec 2026 21:00 From USD $ 105",
+      "context_preview": "UEFA Champions League (Football (Soccer)) Bayern Munich vs Slavia Prague Munich, Germany - Allianz Arena Tue, 08 Dec 2026 21:00 From USD $ 89",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1525,7 +2145,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Borussia Dortmund vs Inter Dortmund, Germany - Signal Iduna Park (Westfalenstadion) Wed, 09 Dec 2026 21:00 From USD $ 84",
+      "context_preview": "UEFA Champions League (Football (Soccer)) Borussia Dortmund vs Inter Dortmund, Germany - Signal Iduna Park (Westfalenstadion) Wed, 09 Dec 2026 21:00 From USD $ 65",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1553,7 +2173,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) VfB Stuttgart vs Lille LOSC Stuttgart, Germany - MHPArena Wed, 09 Dec 2026 21:00 From USD $ 85",
+      "context_preview": "UEFA Champions League (Football (Soccer)) VfB Stuttgart vs Lille LOSC Stuttgart, Germany - MHPArena Wed, 09 Dec 2026 21:00 From USD $ 77",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1759,118 +2379,6 @@
         "freshness": 5
       },
       "total_score": 25,
-      "recommended": false
-    },
-    {
-      "event_id": "392268",
-      "title": "French Ligue 1 (Football (Soccer)) Troyes vs Lyon Troyes, France - Stade de l'Aube Sun, 06 Dec 2026 15:00",
-      "event_date": "2026-12-06T15:00:00+00:00",
-      "source_url": "https://sportsevents365.com/event/392268",
-      "source_group": "ligue-1",
-      "source_geo": "EU",
-      "target_markets": [
-        "GB",
-        "EU",
-        "AE",
-        "SA",
-        "QA",
-        "KW",
-        "OM"
-      ],
-      "context_preview": "French Ligue 1 (Football (Soccer)) Troyes vs Lyon Troyes, France - Stade de l'Aube Sun, 06 Dec 2026 15:00 Only a few tickets left From USD $ 45",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 4,
-        "affiliate_readiness": 4,
-        "geo_fit": 4,
-        "visual_potential": 5,
-        "freshness": 2
-      },
-      "total_score": 24,
-      "recommended": false
-    },
-    {
-      "event_id": "391649",
-      "title": "Italian Serie A (Football (Soccer)) AC Milan vs Parma FC Milan, Italy - Stadio San Siro (Giuseppe Meazza) Sun, 06 Dec 2026 20:45",
-      "event_date": "2026-12-06T20:45:00+00:00",
-      "source_url": "https://sportsevents365.com/event/391649",
-      "source_group": "serie-a",
-      "source_geo": "EU",
-      "target_markets": [
-        "GB",
-        "EU",
-        "AE",
-        "SA",
-        "QA",
-        "KW",
-        "OM"
-      ],
-      "context_preview": "Italian Serie A (Football (Soccer)) AC Milan vs Parma FC Milan, Italy - Stadio San Siro (Giuseppe Meazza) Sun, 06 Dec 2026 20:45 From USD $ 40",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 4,
-        "affiliate_readiness": 4,
-        "geo_fit": 4,
-        "visual_potential": 5,
-        "freshness": 2
-      },
-      "total_score": 24,
-      "recommended": false
-    },
-    {
-      "event_id": "392262",
-      "title": "French Ligue 1 (Football (Soccer)) Olympique de Marseille ( OM ) vs OGC Nice Marseille, France - Stade Velodrome Sun, 06 Dec 2026 20:45",
-      "event_date": "2026-12-06T20:45:00+00:00",
-      "source_url": "https://sportsevents365.com/event/392262",
-      "source_group": "ligue-1",
-      "source_geo": "EU",
-      "target_markets": [
-        "GB",
-        "EU",
-        "AE",
-        "SA",
-        "QA",
-        "KW",
-        "OM"
-      ],
-      "context_preview": "French Ligue 1 (Football (Soccer)) Olympique de Marseille ( OM ) vs OGC Nice Marseille, France - Stade Velodrome Sun, 06 Dec 2026 20:45 Only a few tickets left From USD $ 43",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 4,
-        "affiliate_readiness": 4,
-        "geo_fit": 4,
-        "visual_potential": 5,
-        "freshness": 2
-      },
-      "total_score": 24,
-      "recommended": false
-    },
-    {
-      "event_id": "395392",
-      "title": "Spanish La Liga (Football (Soccer)) Atletico Madrid vs Real Betis Balompie Madrid, Spain - Estadio Metropolitano Madrid Sun, 06 Dec 2026 21:00",
-      "event_date": "2026-12-06T21:00:00+00:00",
-      "source_url": "https://sportsevents365.com/event/395392",
-      "source_group": "la-liga",
-      "source_geo": "EU",
-      "target_markets": [
-        "GB",
-        "EU",
-        "AE",
-        "SA",
-        "QA",
-        "KW",
-        "OM"
-      ],
-      "context_preview": "Spanish La Liga (Football (Soccer)) Atletico Madrid vs Real Betis Balompie Madrid, Spain - Estadio Metropolitano Madrid Sun, 06 Dec 2026 21:00 From USD $ 120",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 4,
-        "affiliate_readiness": 4,
-        "geo_fit": 4,
-        "visual_potential": 5,
-        "freshness": 2
-      },
-      "total_score": 24,
       "recommended": false
     },
     {
@@ -2113,7 +2621,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "German Bundesliga (Football (Soccer)) Borussia Dortmund vs FC Augsburg Dortmund, Germany - Signal Iduna Park (Westfalenstadion) Sat, 12 Dec 2026 15:30 From USD $ 90",
+      "context_preview": "German Bundesliga (Football (Soccer)) Borussia Dortmund vs FC Augsburg Dortmund, Germany - Signal Iduna Park (Westfalenstadion) Sat, 12 Dec 2026 15:30 From USD $ 65",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2141,7 +2649,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "German Bundesliga (Football (Soccer)) FC Koln vs RB Leipzig Cologne, Germany - RheinEnergie Stadion Sat, 12 Dec 2026 15:30 From USD $ 192",
+      "context_preview": "German Bundesliga (Football (Soccer)) FC Koln vs RB Leipzig Cologne, Germany - RheinEnergie Stadion Sat, 12 Dec 2026 15:30 From USD $ 114",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2169,7 +2677,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "German Bundesliga (Football (Soccer)) VfB Stuttgart vs Union Berlin Stuttgart, Germany - MHPArena Sat, 12 Dec 2026 15:30 From USD $ 132",
+      "context_preview": "German Bundesliga (Football (Soccer)) VfB Stuttgart vs Union Berlin Stuttgart, Germany - MHPArena Sat, 12 Dec 2026 15:30 From USD $ 79",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2225,7 +2733,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "French Ligue 1 (Football (Soccer)) Paris SG vs Paris FC Paris, France - Parc des Princes Sat, 12 Dec 2026 17:15 From USD $ 126",
+      "context_preview": "French Ligue 1 (Football (Soccer)) Paris SG vs Paris FC Paris, France - Parc des Princes Sat, 12 Dec 2026 17:15 From USD $ 128",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2281,7 +2789,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "German Bundesliga (Football (Soccer)) Borussia Mönchengladbach vs Eintracht Frankfurt Monchengladbach, Germany - Borussia Park Sat, 12 Dec 2026 18:30 From USD $ 46",
+      "context_preview": "German Bundesliga (Football (Soccer)) Borussia Mönchengladbach vs Eintracht Frankfurt Monchengladbach, Germany - Borussia Park Sat, 12 Dec 2026 18:30 From USD $ 40",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2309,7 +2817,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Italian Serie A (Football (Soccer)) Como vs Bologna FC Como, Italy - Stadio Giuseppe Sinigaglia Sat, 12 Dec 2026 20:45 Only a few tickets left From USD $ 436",
+      "context_preview": "Italian Serie A (Football (Soccer)) Como vs Bologna FC Como, Italy - Stadio Giuseppe Sinigaglia Sat, 12 Dec 2026 20:45 Only a few tickets left From USD $ 437",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2449,7 +2957,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Italian Serie A (Football (Soccer)) SS Lazio vs AS Roma Rome, Italy - Stadio Olimpico (Roma) Sun, 13 Dec 2026 12:30 From USD $ 184",
+      "context_preview": "Italian Serie A (Football (Soccer)) SS Lazio vs AS Roma Rome, Italy - Stadio Olimpico (Roma) Sun, 13 Dec 2026 12:30 Only a few tickets left From USD $ 367",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2477,7 +2985,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Spanish La Liga (Football (Soccer)) Atletico Madrid vs Valencia CF Madrid, Spain - Estadio Metropolitano Madrid Sun, 13 Dec 2026 14:00 From USD $ 80",
+      "context_preview": "Spanish La Liga (Football (Soccer)) Atletico Madrid vs Valencia CF Madrid, Spain - Estadio Metropolitano Madrid Sun, 13 Dec 2026 14:00 From USD $ 85",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2589,7 +3097,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Spanish La Liga (Football (Soccer)) Deportivo La Coruna vs Athletic Club Bilbao La Coruna, Spain - Estadio Municipal de Riazor Sun, 13 Dec 2026 16:15 Only a few tickets left From USD $ 176",
+      "context_preview": "Spanish La Liga (Football (Soccer)) Deportivo La Coruna vs Athletic Club Bilbao La Coruna, Spain - Estadio Municipal de Riazor Sun, 13 Dec 2026 16:15 Only a few tickets left From USD $ 152",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2729,7 +3237,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Italian Serie A (Football (Soccer)) SSC Napoli vs AC Milan Naples, Italy - Stadio Diego Armando Maradona Sun, 13 Dec 2026 20:45 From USD $ 65",
+      "context_preview": "Italian Serie A (Football (Soccer)) SSC Napoli vs AC Milan Naples, Italy - Stadio Diego Armando Maradona Sun, 13 Dec 2026 20:45 From USD $ 62",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2798,6 +3306,34 @@
       "recommended": false
     },
     {
+      "event_id": "391663",
+      "title": "Italian Serie A (Football (Soccer)) Juventus FC vs A.C. Monza Turin, Italy - Juventus Stadium Mon, 14 Dec 2026 20:45",
+      "event_date": "2026-12-14T20:45:00+00:00",
+      "source_url": "https://sportsevents365.com/event/391663",
+      "source_group": "serie-a",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "Italian Serie A (Football (Soccer)) Juventus FC vs A.C. Monza Turin, Italy - Juventus Stadium Mon, 14 Dec 2026 20:45 From USD $ 36",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 2
+      },
+      "total_score": 24,
+      "recommended": false
+    },
+    {
       "event_id": "399237",
       "title": "Football (Soccer) Europa League Final: To be decided vs To be decided UEFA Europa League Deutsche Bank Park (Waldstadion) Frankfurt, Germany Wed, 26 May 2027",
       "event_date": "2027-05-26T00:00:00+00:00",
@@ -2835,7 +3371,7 @@
       "target_markets": [
         "GLOBAL"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Viking FK vs Feyenoord Stavanger, Norway - Viking Stadion Tue, 08 Dec 2026 18:45 Only a few tickets left From USD $ 2,482",
+      "context_preview": "UEFA Champions League (Football (Soccer)) Viking FK vs Feyenoord Stavanger, Norway - Viking Stadion Tue, 08 Dec 2026 18:45 Only a few tickets left From USD $ 2,487",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -2857,7 +3393,7 @@
       "target_markets": [
         "GLOBAL"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) AEK Athens vs Galatasaray SK Athens, Greece - OPAP Arena (Agia Sophia) Tue, 08 Dec 2026 22:00 Only a few tickets left From USD $ 2,567",
+      "context_preview": "UEFA Champions League (Football (Soccer)) AEK Athens vs Galatasaray SK Athens, Greece - OPAP Arena (Agia Sophia) Tue, 08 Dec 2026 22:00 Only a few tickets left From USD $ 2,572",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -2879,7 +3415,7 @@
       "target_markets": [
         "GLOBAL"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Slovan Bratislava vs Shakhtar Donetsk Bratislava, Slovakia - Tehelne Pole Wed, 09 Dec 2026 18:45 From USD $ 170",
+      "context_preview": "UEFA Champions League (Football (Soccer)) Slovan Bratislava vs Shakhtar Donetsk Bratislava, Slovakia - Tehelne Pole Wed, 09 Dec 2026 18:45 From USD $ 171",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
