@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T06:20:56.670Z",
-  "event_name": "schedule",
-  "status": "no-slot",
+  "generated_at": "2026-12-10T19:33:17.784Z",
+  "event_name": "workflow_run",
+  "status": "nothing-new",
   "channels": [
     {
       "service": "pinterest",
@@ -19,6 +19,15 @@
       "paused": false
     }
   ],
-  "posts": [],
+  "posts": [
+    {
+      "service": "tiktok",
+      "status": "nothing-new"
+    },
+    {
+      "service": "youtube",
+      "status": "nothing-new"
+    }
+  ],
   "error": null
 }
