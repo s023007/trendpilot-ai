@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:18:21.281623+00:00",
+  "generated_at": "2027-01-01T11:29:47.753786+00:00",
   "policy_version": 3,
   "publication_threshold": 27,
   "source_report": [
@@ -13,13 +13,13 @@
       "id": "premier-league",
       "url": "https://sportsevents365.com/dock/competition/premier-league",
       "http": 200,
-      "candidates": 14
+      "candidates": 13
     },
     {
       "id": "la-liga",
       "url": "https://sportsevents365.com/dock/competition/la-liga",
       "http": 200,
-      "candidates": 11
+      "candidates": 12
     },
     {
       "id": "champions-league",
@@ -31,7 +31,7 @@
       "id": "serie-a",
       "url": "https://sportsevents365.com/dock/competition/serie-a",
       "http": 200,
-      "candidates": 10
+      "candidates": 9
     },
     {
       "id": "bundesliga",
@@ -49,7 +49,7 @@
       "id": "saudi-arabia",
       "url": "https://sportsevents365.com/events/country/1143",
       "http": 200,
-      "candidates": 7
+      "candidates": 8
     },
     {
       "id": "formula-one",
@@ -59,7 +59,7 @@
     }
   ],
   "candidate_count": 101,
-  "recommended_count": 29,
+  "recommended_count": 26,
   "top_recommendations": [
     {
       "event_id": "402344",
@@ -105,7 +105,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Manchester United vs Bayern Munich Manchester, England - Old Trafford Wed, 20 Jan 2027 20:00 From USD $ 191",
+      "context_preview": "UEFA Champions League (Football (Soccer)) Manchester United vs Bayern Munich Manchester, England - Old Trafford Wed, 20 Jan 2027 20:00 From USD $ 190",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -159,7 +159,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Formula 1 (Car Racing) Saudi Arabian Grand Prix (19-21 Mar 2027) Jeddah, Saudi Arabia - Jeddah Street Circuit Sun, 21 Mar 2027 20:00 From USD $ 269",
+      "context_preview": "Formula 1 (Car Racing) Saudi Arabian Grand Prix (19-21 Mar 2027) Jeddah, Saudi Arabia - Jeddah Street Circuit Sun, 21 Mar 2027 20:00 From USD $ 268",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -169,56 +169,6 @@
         "freshness": 5
       },
       "total_score": 29,
-      "recommended": true
-    },
-    {
-      "event_id": "401302",
-      "title": "Basketball New York Knicks vs Denver Nuggets NBA (Basketball) Madison Square Garden New York City, NY, USA Mon, 11 Jan 2027",
-      "event_date": "2027-01-11T00:00:00+00:00",
-      "source_url": "https://sportsevents365.com/event/401302",
-      "source_group": "top-events",
-      "source_geo": "GLOBAL",
-      "target_markets": [
-        "US"
-      ],
-      "context_preview": "Basketball New York Knicks vs Denver Nuggets NBA (Basketball) Madison Square Garden New York City, NY, USA Mon, 11 Jan 2027",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 4,
-        "affiliate_readiness": 4,
-        "geo_fit": 5,
-        "visual_potential": 5,
-        "freshness": 5
-      },
-      "total_score": 28,
-      "recommended": true
-    },
-    {
-      "event_id": "402399",
-      "title": "Football (Soccer) Inter vs Liverpool UEFA Champions League Stadio San Siro (Giuseppe Meazza) Milan, Italy Tue, 19 Jan 2027",
-      "event_date": "2027-01-19T00:00:00+00:00",
-      "source_url": "https://sportsevents365.com/event/402399",
-      "source_group": "top-events",
-      "source_geo": "GLOBAL",
-      "target_markets": [
-        "GB",
-        "EU",
-        "AE",
-        "SA",
-        "QA",
-        "KW",
-        "OM"
-      ],
-      "context_preview": "Football (Soccer) Inter vs Liverpool UEFA Champions League Stadio San Siro (Giuseppe Meazza) Milan, Italy Tue, 19 Jan 2027",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 5,
-        "affiliate_readiness": 4,
-        "geo_fit": 4,
-        "visual_potential": 5,
-        "freshness": 5
-      },
-      "total_score": 28,
       "recommended": true
     },
     {
@@ -278,6 +228,34 @@
       "recommended": true
     },
     {
+      "event_id": "402399",
+      "title": "UEFA Champions League (Football (Soccer)) Inter vs Liverpool Milan, Italy - Stadio San Siro (Giuseppe Meazza) Tue, 19 Jan 2027 21:00",
+      "event_date": "2027-01-19T21:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/402399",
+      "source_group": "champions-league",
+      "source_geo": "GLOBAL",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "UEFA Champions League (Football (Soccer)) Inter vs Liverpool Milan, Italy - Stadio San Siro (Giuseppe Meazza) Tue, 19 Jan 2027 21:00 From USD $ 117",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 5,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 28,
+      "recommended": true
+    },
+    {
       "event_id": "402419",
       "title": "UEFA Champions League (Football (Soccer)) Lille LOSC vs Slovan Bratislava Lille, France - Stade Pierre-Mauroy Tue, 19 Jan 2027 21:00",
       "event_date": "2027-01-19T21:00:00+00:00",
@@ -307,10 +285,10 @@
     },
     {
       "event_id": "402457",
-      "title": "UEFA Champions League (Football (Soccer)) Sporting Club Portugal (Lisbon) vs FC Barcelona Lisbon, Portugal - Estádio José Alvalade Wed, 20 Jan 2027 20:00",
-      "event_date": "2027-01-20T20:00:00+00:00",
+      "title": "Football (Soccer) Sporting Club Portugal (Lisbon) vs FC Barcelona UEFA Champions League Est&aacute;dio Jos&eacute; Alvalade Lisbon, Portugal Wed, 20 Jan 2027",
+      "event_date": "2027-01-20T00:00:00+00:00",
       "source_url": "https://sportsevents365.com/event/402457",
-      "source_group": "champions-league",
+      "source_group": "top-events",
       "source_geo": "GLOBAL",
       "target_markets": [
         "GB",
@@ -321,7 +299,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Sporting Club Portugal (Lisbon) vs FC Barcelona Lisbon, Portugal - Estádio José Alvalade Wed, 20 Jan 2027 20:00 From USD $ 178",
+      "context_preview": "Football (Soccer) Sporting Club Portugal (Lisbon) vs FC Barcelona UEFA Champions League Est&aacute;dio Jos&eacute; Alvalade Lisbon, Portugal Wed, 20 Jan 2027",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -349,7 +327,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Real Betis Balompie vs Arsenal Seville, Spain - Estadio Olimpico de La Cartuja Wed, 20 Jan 2027 21:00 From USD $ 180",
+      "context_preview": "UEFA Champions League (Football (Soccer)) Real Betis Balompie vs Arsenal Seville, Spain - Estadio Olimpico de La Cartuja Wed, 20 Jan 2027 21:00 From USD $ 179",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -443,62 +421,6 @@
         "freshness": 5
       },
       "total_score": 28,
-      "recommended": true
-    },
-    {
-      "event_id": "395803",
-      "title": "German Bundesliga (Football (Soccer)) Werder Bremen vs Union Berlin Bremen, Germany - Weserstadion Sun, 10 Jan 2027 15:30",
-      "event_date": "2027-01-10T15:30:00+00:00",
-      "source_url": "https://sportsevents365.com/event/395803",
-      "source_group": "bundesliga",
-      "source_geo": "EU",
-      "target_markets": [
-        "GB",
-        "EU",
-        "AE",
-        "SA",
-        "QA",
-        "KW",
-        "OM"
-      ],
-      "context_preview": "German Bundesliga (Football (Soccer)) Werder Bremen vs Union Berlin Bremen, Germany - Weserstadion Sun, 10 Jan 2027 15:30 From USD $ 51",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 4,
-        "affiliate_readiness": 4,
-        "geo_fit": 4,
-        "visual_potential": 5,
-        "freshness": 5
-      },
-      "total_score": 27,
-      "recommended": true
-    },
-    {
-      "event_id": "395799",
-      "title": "German Bundesliga (Football (Soccer)) Hamburg SV vs Bayer Leverkusen Hamburg, Germany - Volksparkstadion Sun, 10 Jan 2027 17:30",
-      "event_date": "2027-01-10T17:30:00+00:00",
-      "source_url": "https://sportsevents365.com/event/395799",
-      "source_group": "bundesliga",
-      "source_geo": "EU",
-      "target_markets": [
-        "GB",
-        "EU",
-        "AE",
-        "SA",
-        "QA",
-        "KW",
-        "OM"
-      ],
-      "context_preview": "German Bundesliga (Football (Soccer)) Hamburg SV vs Bayer Leverkusen Hamburg, Germany - Volksparkstadion Sun, 10 Jan 2027 17:30 From USD $ 164",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 4,
-        "affiliate_readiness": 4,
-        "geo_fit": 4,
-        "visual_potential": 5,
-        "freshness": 5
-      },
-      "total_score": 27,
       "recommended": true
     },
     {
@@ -601,7 +523,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "German Bundesliga (Football (Soccer)) FSV Mainz vs 1899 Hoffenheim Mainz, Germany - Mewa Arena (ex Opel arena) Tue, 12 Jan 2027 20:30 From USD $ 110",
+      "context_preview": "German Bundesliga (Football (Soccer)) FSV Mainz vs 1899 Hoffenheim Mainz, Germany - Mewa Arena (ex Opel arena) Tue, 12 Jan 2027 20:30 From USD $ 109",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -629,7 +551,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "German Bundesliga (Football (Soccer)) Bayern Munich vs Bayer Leverkusen Munich, Germany - Allianz Arena Wed, 13 Jan 2027 20:30 From USD $ 85",
+      "context_preview": "German Bundesliga (Football (Soccer)) Bayern Munich vs Bayer Leverkusen Munich, Germany - Allianz Arena Wed, 13 Jan 2027 20:30 From USD $ 80",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -657,7 +579,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "French Ligue 1 (Football (Soccer)) Olympique de Marseille ( OM ) vs Lille LOSC Marseille, France - Stade Velodrome Fri, 15 Jan 2027 20:45 Only a few tickets left From USD $ 120",
+      "context_preview": "French Ligue 1 (Football (Soccer)) Olympique de Marseille ( OM ) vs Lille LOSC Marseille, France - Stade Velodrome Fri, 15 Jan 2027 20:45 Only a few tickets left From USD $ 119",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -685,7 +607,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "French Ligue 1 (Football (Soccer)) Angers SCO vs Paris SG Angers, France - Stade Raymond Kopa Sat, 16 Jan 2027 17:15 From USD $ 142",
+      "context_preview": "French Ligue 1 (Football (Soccer)) Angers SCO vs Paris SG Angers, France - Stade Raymond Kopa Sat, 16 Jan 2027 17:15 From USD $ 141",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -769,7 +691,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "French Ligue 1 (Football (Soccer)) Stade Rennais F.C vs RC Lens Rennes, France - Roazhon Park Sat, 16 Jan 2027 20:45 Only a few tickets left From USD $ 185",
+      "context_preview": "French Ligue 1 (Football (Soccer)) Stade Rennais F.C vs RC Lens Rennes, France - Roazhon Park Sat, 16 Jan 2027 20:45 Only a few tickets left From USD $ 184",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -911,7 +833,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Manchester United vs Bayern Munich Manchester, England - Old Trafford Wed, 20 Jan 2027 20:00 From USD $ 191",
+      "context_preview": "UEFA Champions League (Football (Soccer)) Manchester United vs Bayern Munich Manchester, England - Old Trafford Wed, 20 Jan 2027 20:00 From USD $ 190",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -965,7 +887,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Formula 1 (Car Racing) Saudi Arabian Grand Prix (19-21 Mar 2027) Jeddah, Saudi Arabia - Jeddah Street Circuit Sun, 21 Mar 2027 20:00 From USD $ 269",
+      "context_preview": "Formula 1 (Car Racing) Saudi Arabian Grand Prix (19-21 Mar 2027) Jeddah, Saudi Arabia - Jeddah Street Circuit Sun, 21 Mar 2027 20:00 From USD $ 268",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -975,56 +897,6 @@
         "freshness": 5
       },
       "total_score": 29,
-      "recommended": true
-    },
-    {
-      "event_id": "401302",
-      "title": "Basketball New York Knicks vs Denver Nuggets NBA (Basketball) Madison Square Garden New York City, NY, USA Mon, 11 Jan 2027",
-      "event_date": "2027-01-11T00:00:00+00:00",
-      "source_url": "https://sportsevents365.com/event/401302",
-      "source_group": "top-events",
-      "source_geo": "GLOBAL",
-      "target_markets": [
-        "US"
-      ],
-      "context_preview": "Basketball New York Knicks vs Denver Nuggets NBA (Basketball) Madison Square Garden New York City, NY, USA Mon, 11 Jan 2027",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 4,
-        "affiliate_readiness": 4,
-        "geo_fit": 5,
-        "visual_potential": 5,
-        "freshness": 5
-      },
-      "total_score": 28,
-      "recommended": true
-    },
-    {
-      "event_id": "402399",
-      "title": "Football (Soccer) Inter vs Liverpool UEFA Champions League Stadio San Siro (Giuseppe Meazza) Milan, Italy Tue, 19 Jan 2027",
-      "event_date": "2027-01-19T00:00:00+00:00",
-      "source_url": "https://sportsevents365.com/event/402399",
-      "source_group": "top-events",
-      "source_geo": "GLOBAL",
-      "target_markets": [
-        "GB",
-        "EU",
-        "AE",
-        "SA",
-        "QA",
-        "KW",
-        "OM"
-      ],
-      "context_preview": "Football (Soccer) Inter vs Liverpool UEFA Champions League Stadio San Siro (Giuseppe Meazza) Milan, Italy Tue, 19 Jan 2027",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 5,
-        "affiliate_readiness": 4,
-        "geo_fit": 4,
-        "visual_potential": 5,
-        "freshness": 5
-      },
-      "total_score": 28,
       "recommended": true
     },
     {
@@ -1084,6 +956,34 @@
       "recommended": true
     },
     {
+      "event_id": "402399",
+      "title": "UEFA Champions League (Football (Soccer)) Inter vs Liverpool Milan, Italy - Stadio San Siro (Giuseppe Meazza) Tue, 19 Jan 2027 21:00",
+      "event_date": "2027-01-19T21:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/402399",
+      "source_group": "champions-league",
+      "source_geo": "GLOBAL",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "UEFA Champions League (Football (Soccer)) Inter vs Liverpool Milan, Italy - Stadio San Siro (Giuseppe Meazza) Tue, 19 Jan 2027 21:00 From USD $ 117",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 5,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 5
+      },
+      "total_score": 28,
+      "recommended": true
+    },
+    {
       "event_id": "402419",
       "title": "UEFA Champions League (Football (Soccer)) Lille LOSC vs Slovan Bratislava Lille, France - Stade Pierre-Mauroy Tue, 19 Jan 2027 21:00",
       "event_date": "2027-01-19T21:00:00+00:00",
@@ -1113,10 +1013,10 @@
     },
     {
       "event_id": "402457",
-      "title": "UEFA Champions League (Football (Soccer)) Sporting Club Portugal (Lisbon) vs FC Barcelona Lisbon, Portugal - Estádio José Alvalade Wed, 20 Jan 2027 20:00",
-      "event_date": "2027-01-20T20:00:00+00:00",
+      "title": "Football (Soccer) Sporting Club Portugal (Lisbon) vs FC Barcelona UEFA Champions League Est&aacute;dio Jos&eacute; Alvalade Lisbon, Portugal Wed, 20 Jan 2027",
+      "event_date": "2027-01-20T00:00:00+00:00",
       "source_url": "https://sportsevents365.com/event/402457",
-      "source_group": "champions-league",
+      "source_group": "top-events",
       "source_geo": "GLOBAL",
       "target_markets": [
         "GB",
@@ -1127,7 +1027,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Sporting Club Portugal (Lisbon) vs FC Barcelona Lisbon, Portugal - Estádio José Alvalade Wed, 20 Jan 2027 20:00 From USD $ 178",
+      "context_preview": "Football (Soccer) Sporting Club Portugal (Lisbon) vs FC Barcelona UEFA Champions League Est&aacute;dio Jos&eacute; Alvalade Lisbon, Portugal Wed, 20 Jan 2027",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1155,7 +1055,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Real Betis Balompie vs Arsenal Seville, Spain - Estadio Olimpico de La Cartuja Wed, 20 Jan 2027 21:00 From USD $ 180",
+      "context_preview": "UEFA Champions League (Football (Soccer)) Real Betis Balompie vs Arsenal Seville, Spain - Estadio Olimpico de La Cartuja Wed, 20 Jan 2027 21:00 From USD $ 179",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1249,62 +1149,6 @@
         "freshness": 5
       },
       "total_score": 28,
-      "recommended": true
-    },
-    {
-      "event_id": "395803",
-      "title": "German Bundesliga (Football (Soccer)) Werder Bremen vs Union Berlin Bremen, Germany - Weserstadion Sun, 10 Jan 2027 15:30",
-      "event_date": "2027-01-10T15:30:00+00:00",
-      "source_url": "https://sportsevents365.com/event/395803",
-      "source_group": "bundesliga",
-      "source_geo": "EU",
-      "target_markets": [
-        "GB",
-        "EU",
-        "AE",
-        "SA",
-        "QA",
-        "KW",
-        "OM"
-      ],
-      "context_preview": "German Bundesliga (Football (Soccer)) Werder Bremen vs Union Berlin Bremen, Germany - Weserstadion Sun, 10 Jan 2027 15:30 From USD $ 51",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 4,
-        "affiliate_readiness": 4,
-        "geo_fit": 4,
-        "visual_potential": 5,
-        "freshness": 5
-      },
-      "total_score": 27,
-      "recommended": true
-    },
-    {
-      "event_id": "395799",
-      "title": "German Bundesliga (Football (Soccer)) Hamburg SV vs Bayer Leverkusen Hamburg, Germany - Volksparkstadion Sun, 10 Jan 2027 17:30",
-      "event_date": "2027-01-10T17:30:00+00:00",
-      "source_url": "https://sportsevents365.com/event/395799",
-      "source_group": "bundesliga",
-      "source_geo": "EU",
-      "target_markets": [
-        "GB",
-        "EU",
-        "AE",
-        "SA",
-        "QA",
-        "KW",
-        "OM"
-      ],
-      "context_preview": "German Bundesliga (Football (Soccer)) Hamburg SV vs Bayer Leverkusen Hamburg, Germany - Volksparkstadion Sun, 10 Jan 2027 17:30 From USD $ 164",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 4,
-        "affiliate_readiness": 4,
-        "geo_fit": 4,
-        "visual_potential": 5,
-        "freshness": 5
-      },
-      "total_score": 27,
       "recommended": true
     },
     {
@@ -1407,7 +1251,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "German Bundesliga (Football (Soccer)) FSV Mainz vs 1899 Hoffenheim Mainz, Germany - Mewa Arena (ex Opel arena) Tue, 12 Jan 2027 20:30 From USD $ 110",
+      "context_preview": "German Bundesliga (Football (Soccer)) FSV Mainz vs 1899 Hoffenheim Mainz, Germany - Mewa Arena (ex Opel arena) Tue, 12 Jan 2027 20:30 From USD $ 109",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -1435,7 +1279,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "German Bundesliga (Football (Soccer)) Bayern Munich vs Bayer Leverkusen Munich, Germany - Allianz Arena Wed, 13 Jan 2027 20:30 From USD $ 85",
+      "context_preview": "German Bundesliga (Football (Soccer)) Bayern Munich vs Bayer Leverkusen Munich, Germany - Allianz Arena Wed, 13 Jan 2027 20:30 From USD $ 80",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -1463,7 +1307,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "French Ligue 1 (Football (Soccer)) Olympique de Marseille ( OM ) vs Lille LOSC Marseille, France - Stade Velodrome Fri, 15 Jan 2027 20:45 Only a few tickets left From USD $ 120",
+      "context_preview": "French Ligue 1 (Football (Soccer)) Olympique de Marseille ( OM ) vs Lille LOSC Marseille, France - Stade Velodrome Fri, 15 Jan 2027 20:45 Only a few tickets left From USD $ 119",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -1491,7 +1335,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "French Ligue 1 (Football (Soccer)) Angers SCO vs Paris SG Angers, France - Stade Raymond Kopa Sat, 16 Jan 2027 17:15 From USD $ 142",
+      "context_preview": "French Ligue 1 (Football (Soccer)) Angers SCO vs Paris SG Angers, France - Stade Raymond Kopa Sat, 16 Jan 2027 17:15 From USD $ 141",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -1575,7 +1419,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "French Ligue 1 (Football (Soccer)) Stade Rennais F.C vs RC Lens Rennes, France - Roazhon Park Sat, 16 Jan 2027 20:45 Only a few tickets left From USD $ 185",
+      "context_preview": "French Ligue 1 (Football (Soccer)) Stade Rennais F.C vs RC Lens Rennes, France - Roazhon Park Sat, 16 Jan 2027 20:45 Only a few tickets left From USD $ 184",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -1687,7 +1531,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Leeds United vs Everton FC Leeds, England - Elland Road Fri, 01 Jan 2027 20:00 From USD $ 168",
+      "context_preview": "English Premier League (Football (Soccer)) Leeds United vs Everton FC Leeds, England - Elland Road Fri, 01 Jan 2027 20:00 From USD $ 141",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1741,7 +1585,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Brighton & Hove Albion vs Manchester United Brighton, England - Amex Stadium (Falmer Stadium) Sat, 02 Jan 2027 12:30 From USD $ 319",
+      "context_preview": "English Premier League (Football (Soccer)) Brighton & Hove Albion vs Manchester United Brighton, England - Amex Stadium (Falmer Stadium) Sat, 02 Jan 2027 12:30 Only a few tickets left From USD $ 360",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1769,7 +1613,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Liverpool vs Coventry City Liverpool, England - Anfield Sat, 02 Jan 2027 15:00 From USD $ 288",
+      "context_preview": "English Premier League (Football (Soccer)) Liverpool vs Coventry City Liverpool, England - Anfield Sat, 02 Jan 2027 15:00 From USD $ 272",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1797,7 +1641,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Arsenal vs Ipswich Town London, England - Emirates Stadium Sat, 02 Jan 2027 15:00 From USD $ 138",
+      "context_preview": "English Premier League (Football (Soccer)) Arsenal vs Ipswich Town London, England - Emirates Stadium Sat, 02 Jan 2027 15:00 From USD $ 141",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1825,35 +1669,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Brentford vs Crystal Palace London, England - Brentford Community Stadium (Gtech) Sat, 02 Jan 2027 15:00 From USD $ 257",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 5,
-        "affiliate_readiness": 4,
-        "geo_fit": 5,
-        "visual_potential": 5,
-        "freshness": 2
-      },
-      "total_score": 26,
-      "recommended": false
-    },
-    {
-      "event_id": "393867",
-      "title": "English Premier League (Football (Soccer)) Nottingham Forest vs Fulham FC Nottingham, England - City Ground Sat, 02 Jan 2027 15:00",
-      "event_date": "2027-01-02T15:00:00+00:00",
-      "source_url": "https://sportsevents365.com/event/393867",
-      "source_group": "premier-league",
-      "source_geo": "GB",
-      "target_markets": [
-        "GB",
-        "AE",
-        "SA",
-        "QA",
-        "KW",
-        "OM",
-        "IE"
-      ],
-      "context_preview": "English Premier League (Football (Soccer)) Nottingham Forest vs Fulham FC Nottingham, England - City Ground Sat, 02 Jan 2027 15:00 Only a few tickets left From USD $ 1,271",
+      "context_preview": "English Premier League (Football (Soccer)) Brentford vs Crystal Palace London, England - Brentford Community Stadium (Gtech) Sat, 02 Jan 2027 15:00 From USD $ 222",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1881,7 +1697,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) A.F.C. Bournemouth vs Aston Villa Bournemouth, England - Dean Court (Vitality Stadium) Sat, 02 Jan 2027 17:30 Only a few tickets left From USD $ 738",
+      "context_preview": "English Premier League (Football (Soccer)) A.F.C. Bournemouth vs Aston Villa Bournemouth, England - Dean Court (Vitality Stadium) Sat, 02 Jan 2027 17:30 Only a few tickets left From USD $ 735",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1909,7 +1725,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Chelsea vs Newcastle United London, England - Stamford Bridge Sun, 03 Jan 2027 14:00 From USD $ 172",
+      "context_preview": "English Premier League (Football (Soccer)) Chelsea vs Newcastle United London, England - Stamford Bridge Sun, 03 Jan 2027 14:00 From USD $ 287",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1937,7 +1753,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Manchester City vs Tottenham Hotspur Manchester, England - Etihad Stadium Sun, 03 Jan 2027 16:30 From USD $ 132",
+      "context_preview": "English Premier League (Football (Soccer)) Manchester City vs Tottenham Hotspur Manchester, England - Etihad Stadium Sun, 03 Jan 2027 16:30 From USD $ 136",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -1965,7 +1781,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Arsenal vs Brentford London, England - Emirates Stadium Tue, 05 Jan 2027 19:30 From USD $ 158",
+      "context_preview": "English Premier League (Football (Soccer)) Arsenal vs Brentford London, England - Emirates Stadium Tue, 05 Jan 2027 19:30 From USD $ 157",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -2021,7 +1837,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Everton FC vs Aston Villa Liverpool, England - Hill Dickinson Stadium Tue, 05 Jan 2027 19:30 From USD $ 92",
+      "context_preview": "English Premier League (Football (Soccer)) Everton FC vs Aston Villa Liverpool, England - Hill Dickinson Stadium Tue, 05 Jan 2027 19:30 From USD $ 91",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -2049,7 +1865,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Nottingham Forest vs Hull City Nottingham, England - City Ground Tue, 05 Jan 2027 19:30 From USD $ 595",
+      "context_preview": "English Premier League (Football (Soccer)) Nottingham Forest vs Hull City Nottingham, England - City Ground Tue, 05 Jan 2027 19:30 From USD $ 594",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -2077,7 +1893,7 @@
         "OM",
         "IE"
       ],
-      "context_preview": "English Premier League (Football (Soccer)) Sunderland AFC vs Liverpool Sunderland, England - Stadium of Light Tue, 05 Jan 2027 20:15 From USD $ 90",
+      "context_preview": "English Premier League (Football (Soccer)) Sunderland AFC vs Liverpool Sunderland, England - Stadium of Light Tue, 05 Jan 2027 20:15 From USD $ 78",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -2099,7 +1915,7 @@
       "target_markets": [
         "GLOBAL"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Galatasaray SK vs Feyenoord Istanbul, Turkey - RAMS Park (Ali Sami Yen Sports Complex) Tue, 19 Jan 2027 19:45 From USD $ 327",
+      "context_preview": "UEFA Champions League (Football (Soccer)) Galatasaray SK vs Feyenoord Istanbul, Turkey - RAMS Park (Ali Sami Yen Sports Complex) Tue, 19 Jan 2027 19:45 From USD $ 326",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -2121,7 +1937,7 @@
       "target_markets": [
         "GLOBAL"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) FC Porto vs Slavia Prague Porto, Portugal - Estadio do Dragao Tue, 19 Jan 2027 20:00 From USD $ 77",
+      "context_preview": "UEFA Champions League (Football (Soccer)) FC Porto vs Slavia Prague Porto, Portugal - Estadio do Dragao Tue, 19 Jan 2027 20:00 From USD $ 78",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -2165,7 +1981,7 @@
       "target_markets": [
         "GLOBAL"
       ],
-      "context_preview": "UEFA Champions League (Football (Soccer)) Fenerbahce SK vs Villarreal FC Istanbul, Turkey - Fenerbahce Sukru Saracoglu Stadyumu Wed, 20 Jan 2027 19:45 From USD $ 327",
+      "context_preview": "UEFA Champions League (Football (Soccer)) Fenerbahce SK vs Villarreal FC Istanbul, Turkey - Fenerbahce Sukru Saracoglu Stadyumu Wed, 20 Jan 2027 19:45 From USD $ 326",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -2253,7 +2069,7 @@
       "target_markets": [
         "GLOBAL"
       ],
-      "context_preview": "Formula 1 (Car Racing) Gulf Air Bahrain Grand Prix: 12-14 Mar 2027 Sakhir, Bahrain - Bahrain International Circuit Sun, 14 Mar 2027 18:00 From USD $ 185",
+      "context_preview": "Formula 1 (Car Racing) Gulf Air Bahrain Grand Prix: 12-14 Mar 2027 Sakhir, Bahrain - Bahrain International Circuit Sun, 14 Mar 2027 18:00 From USD $ 184",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -2281,7 +2097,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Spanish La Liga (Football (Soccer)) RCD Espanyol vs FC Barcelona Barcelona, Spain - RCDE Stadium Sat, 02 Jan 2027 21:00 Only a few tickets left From USD $ 443",
+      "context_preview": "Spanish La Liga (Football (Soccer)) RCD Espanyol vs FC Barcelona Barcelona, Spain - RCDE Stadium Sat, 02 Jan 2027 21:00 Only a few tickets left From USD $ 399",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
@@ -2337,12 +2153,34 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Spanish La Liga (Football (Soccer)) Real Madrid vs Levante UD Madrid, Spain - El Estadio Santiago Bernabeu Sat, 09 Jan 2027 21:00 From USD $ 130",
+      "context_preview": "Spanish La Liga (Football (Soccer)) Real Madrid vs Levante UD Madrid, Spain - El Estadio Santiago Bernabeu Sat, 09 Jan 2027 21:00 From USD $ 128",
       "scores": {
         "search_intent": 5,
         "popularity": 5,
         "affiliate_readiness": 4,
         "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 2
+      },
+      "total_score": 25,
+      "recommended": false
+    },
+    {
+      "event_id": "401302",
+      "title": "Basketball New York Knicks vs Denver Nuggets NBA (Basketball) Madison Square Garden New York City, NY, USA Mon, 11 Jan 2027",
+      "event_date": "2027-01-11T00:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/401302",
+      "source_group": "top-events",
+      "source_geo": "GLOBAL",
+      "target_markets": [
+        "US"
+      ],
+      "context_preview": "Basketball New York Knicks vs Denver Nuggets NBA (Basketball) Madison Square Garden New York City, NY, USA Mon, 11 Jan 2027",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 5,
         "visual_potential": 5,
         "freshness": 2
       },
@@ -2449,7 +2287,35 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Italian Serie A (Football (Soccer)) Torino FC vs Venezia Turin, Italy - Stadio Olimpico Grande Torino Sat, 02 Jan 2027 15:00 Only a few tickets left From USD $ 50",
+      "context_preview": "Italian Serie A (Football (Soccer)) Torino FC vs Venezia Turin, Italy - Stadio Olimpico Grande Torino Sat, 02 Jan 2027 15:00 Only a few tickets left From USD $ 52",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 2
+      },
+      "total_score": 24,
+      "recommended": false
+    },
+    {
+      "event_id": "395423",
+      "title": "Spanish La Liga (Football (Soccer)) Levante UD vs Valencia CF Valencia, Spain - Estadi Ciutat de Valencia Sat, 02 Jan 2027 16:15",
+      "event_date": "2027-01-02T16:15:00+00:00",
+      "source_url": "https://sportsevents365.com/event/395423",
+      "source_group": "la-liga",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "Spanish La Liga (Football (Soccer)) Levante UD vs Valencia CF Valencia, Spain - Estadi Ciutat de Valencia Sat, 02 Jan 2027 16:15 Only a few tickets left From USD $ 135",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2477,7 +2343,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Spanish La Liga (Football (Soccer)) Real Sociedad vs CA Osasuna San Sebastian, Spain - Estadio Anoeta (Reale Arena) Sat, 02 Jan 2027 18:30 From USD $ 185",
+      "context_preview": "Spanish La Liga (Football (Soccer)) Real Sociedad vs CA Osasuna San Sebastian, Spain - Estadio Anoeta (Reale Arena) Sat, 02 Jan 2027 18:30 From USD $ 184",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2505,7 +2371,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Italian Serie A (Football (Soccer)) AS Roma vs Frosinone Rome, Italy - Stadio Olimpico (Roma) Sat, 02 Jan 2027 19:00 From USD $ 118",
+      "context_preview": "Italian Serie A (Football (Soccer)) AS Roma vs Frosinone Rome, Italy - Stadio Olimpico (Roma) Sat, 02 Jan 2027 19:00 From USD $ 117",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2561,35 +2427,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "French Ligue 1 (Football (Soccer)) AS Monaco ( ASM ) vs OGC Nice Monaco, France - Stade Louis II Sat, 02 Jan 2027 21:00 From USD $ 108",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 4,
-        "affiliate_readiness": 4,
-        "geo_fit": 4,
-        "visual_potential": 5,
-        "freshness": 2
-      },
-      "total_score": 24,
-      "recommended": false
-    },
-    {
-      "event_id": "392284",
-      "title": "French Ligue 1 (Football (Soccer)) Paris FC vs Le Havre Paris, France - Stade Jean Bouin Sat, 02 Jan 2027 21:00",
-      "event_date": "2027-01-02T21:00:00+00:00",
-      "source_url": "https://sportsevents365.com/event/392284",
-      "source_group": "ligue-1",
-      "source_geo": "EU",
-      "target_markets": [
-        "GB",
-        "EU",
-        "AE",
-        "SA",
-        "QA",
-        "KW",
-        "OM"
-      ],
-      "context_preview": "French Ligue 1 (Football (Soccer)) Paris FC vs Le Havre Paris, France - Stade Jean Bouin Sat, 02 Jan 2027 21:00 From USD $ 40",
+      "context_preview": "French Ligue 1 (Football (Soccer)) AS Monaco ( ASM ) vs OGC Nice Monaco, France - Stade Louis II Sat, 02 Jan 2027 21:00 From USD $ 58",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2645,7 +2483,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "French Ligue 1 (Football (Soccer)) Troyes vs Stade Rennais F.C Troyes, France - Stade de l'Aube Sat, 02 Jan 2027 21:00 From USD $ 61",
+      "context_preview": "French Ligue 1 (Football (Soccer)) Troyes vs Stade Rennais F.C Troyes, France - Stade de l'Aube Sat, 02 Jan 2027 21:00 From USD $ 60",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2673,7 +2511,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Italian Serie A (Football (Soccer)) Inter vs Sassuolo Milan, Italy - Stadio San Siro (Giuseppe Meazza) Sun, 03 Jan 2027 12:30 From USD $ 46",
+      "context_preview": "Italian Serie A (Football (Soccer)) Inter vs Sassuolo Milan, Italy - Stadio San Siro (Giuseppe Meazza) Sun, 03 Jan 2027 12:30 From USD $ 40",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2729,7 +2567,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Italian Serie A (Football (Soccer)) Como vs US Lecce Como, Italy - Stadio Giuseppe Sinigaglia Sun, 03 Jan 2027 15:00 Only a few tickets left From USD $ 426",
+      "context_preview": "Italian Serie A (Football (Soccer)) Como vs US Lecce Como, Italy - Stadio Giuseppe Sinigaglia Sun, 03 Jan 2027 15:00 Only a few tickets left From USD $ 425",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2798,6 +2636,34 @@
       "recommended": false
     },
     {
+      "event_id": "392284",
+      "title": "French Ligue 1 (Football (Soccer)) Paris FC vs Le Havre Paris, France - Stade Jean Bouin Sun, 03 Jan 2027 17:15",
+      "event_date": "2027-01-03T17:15:00+00:00",
+      "source_url": "https://sportsevents365.com/event/392284",
+      "source_group": "ligue-1",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "French Ligue 1 (Football (Soccer)) Paris FC vs Le Havre Paris, France - Stade Jean Bouin Sun, 03 Jan 2027 17:15 From USD $ 40",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 2
+      },
+      "total_score": 24,
+      "recommended": false
+    },
+    {
       "event_id": "395424",
       "title": "Spanish La Liga (Football (Soccer)) Malaga CF vs Elche CF Malaga, Spain - Estadio La Rosaleda Sun, 03 Jan 2027 18:30",
       "event_date": "2027-01-03T18:30:00+00:00",
@@ -2813,7 +2679,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Spanish La Liga (Football (Soccer)) Malaga CF vs Elche CF Malaga, Spain - Estadio La Rosaleda Sun, 03 Jan 2027 18:30 Only a few tickets left From USD $ 111",
+      "context_preview": "Spanish La Liga (Football (Soccer)) Malaga CF vs Elche CF Malaga, Spain - Estadio La Rosaleda Sun, 03 Jan 2027 18:30 Only a few tickets left From USD $ 179",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2869,7 +2735,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "French Ligue 1 (Football (Soccer)) RC Lens vs Paris SG Lens, France - Stade Felix Bollaert Sun, 03 Jan 2027 20:45 Only a few tickets left From USD $ 91",
+      "context_preview": "French Ligue 1 (Football (Soccer)) RC Lens vs Paris SG Lens, France - Stade Felix Bollaert Sun, 03 Jan 2027 20:45 Only a few tickets left From USD $ 90",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -2910,34 +2776,6 @@
       "recommended": false
     },
     {
-      "event_id": "391692",
-      "title": "Italian Serie A (Football (Soccer)) Genoa CFC vs A.C. Monza Genova, Italy - Stadio Luigi Ferraris Tue, 05 Jan 2027 18:30",
-      "event_date": "2027-01-05T18:30:00+00:00",
-      "source_url": "https://sportsevents365.com/event/391692",
-      "source_group": "serie-a",
-      "source_geo": "EU",
-      "target_markets": [
-        "GB",
-        "EU",
-        "AE",
-        "SA",
-        "QA",
-        "KW",
-        "OM"
-      ],
-      "context_preview": "Italian Serie A (Football (Soccer)) Genoa CFC vs A.C. Monza Genova, Italy - Stadio Luigi Ferraris Tue, 05 Jan 2027 18:30 Only a few tickets left From USD $ 400",
-      "scores": {
-        "search_intent": 5,
-        "popularity": 4,
-        "affiliate_readiness": 4,
-        "geo_fit": 4,
-        "visual_potential": 5,
-        "freshness": 2
-      },
-      "total_score": 24,
-      "recommended": false
-    },
-    {
       "event_id": "391698",
       "title": "Italian Serie A (Football (Soccer)) Venezia vs AS Roma Venice, Italy - Stadio Pierluigi Penzo Tue, 05 Jan 2027 18:30",
       "event_date": "2027-01-05T18:30:00+00:00",
@@ -2953,7 +2791,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Italian Serie A (Football (Soccer)) Venezia vs AS Roma Venice, Italy - Stadio Pierluigi Penzo Tue, 05 Jan 2027 18:30 From USD $ 155",
+      "context_preview": "Italian Serie A (Football (Soccer)) Venezia vs AS Roma Venice, Italy - Stadio Pierluigi Penzo Tue, 05 Jan 2027 18:30 Only a few tickets left From USD $ 855",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -3037,7 +2875,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Italian Serie A (Football (Soccer)) Juventus FC vs Torino FC Turin, Italy - Juventus Stadium Wed, 06 Jan 2027 12:30 From USD $ 138",
+      "context_preview": "Italian Serie A (Football (Soccer)) Juventus FC vs Torino FC Turin, Italy - Juventus Stadium Wed, 06 Jan 2027 12:30 From USD $ 137",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -3093,7 +2931,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Spanish La Liga (Football (Soccer)) Elche CF vs Getafe CF Elche, Spain - Estadio Manuel Martinez Valero Fri, 08 Jan 2027 21:00 From USD $ 129",
+      "context_preview": "Spanish La Liga (Football (Soccer)) Elche CF vs Getafe CF Elche, Spain - Estadio Manuel Martinez Valero Fri, 08 Jan 2027 21:00 From USD $ 128",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -3149,7 +2987,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Spanish La Liga (Football (Soccer)) Deportivo La Coruna vs Rayo Vallecano La Coruna, Spain - Estadio Municipal de Riazor Sat, 09 Jan 2027 14:00 From USD $ 129",
+      "context_preview": "Spanish La Liga (Football (Soccer)) Deportivo La Coruna vs Rayo Vallecano La Coruna, Spain - Estadio Municipal de Riazor Sat, 09 Jan 2027 14:00 From USD $ 128",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -3177,7 +3015,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "German Bundesliga (Football (Soccer)) Eintracht Frankfurt vs Schalke 04 Frankfurt, Germany - Deutsche Bank Park (Waldstadion) Sat, 09 Jan 2027 15:30 From USD $ 240",
+      "context_preview": "German Bundesliga (Football (Soccer)) Eintracht Frankfurt vs Schalke 04 Frankfurt, Germany - Deutsche Bank Park (Waldstadion) Sat, 09 Jan 2027 15:30 From USD $ 239",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -3261,7 +3099,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "German Bundesliga (Football (Soccer)) SC Paderborn vs RB Leipzig Paderborn , Germany - Benteler Arena Sat, 09 Jan 2027 15:30 From USD $ 327",
+      "context_preview": "German Bundesliga (Football (Soccer)) SC Paderborn vs RB Leipzig Paderborn , Germany - Benteler Arena Sat, 09 Jan 2027 15:30 From USD $ 296",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -3317,7 +3155,7 @@
         "KW",
         "OM"
       ],
-      "context_preview": "Spanish La Liga (Football (Soccer)) Valencia CF vs Malaga CF Valencia, Spain - Estadio Mestalla Sat, 09 Jan 2027 18:30 From USD $ 377",
+      "context_preview": "Spanish La Liga (Football (Soccer)) Valencia CF vs Malaga CF Valencia, Spain - Estadio Mestalla Sat, 09 Jan 2027 18:30 From USD $ 376",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -3345,7 +3183,63 @@
         "KW",
         "OM"
       ],
-      "context_preview": "German Bundesliga (Football (Soccer)) Borussia Mönchengladbach vs Bayern Munich Monchengladbach, Germany - Borussia Park Sat, 09 Jan 2027 18:30 From USD $ 273",
+      "context_preview": "German Bundesliga (Football (Soccer)) Borussia Mönchengladbach vs Bayern Munich Monchengladbach, Germany - Borussia Park Sat, 09 Jan 2027 18:30 From USD $ 272",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 2
+      },
+      "total_score": 24,
+      "recommended": false
+    },
+    {
+      "event_id": "395803",
+      "title": "German Bundesliga (Football (Soccer)) Werder Bremen vs Union Berlin Bremen, Germany - Weserstadion Sun, 10 Jan 2027 15:30",
+      "event_date": "2027-01-10T15:30:00+00:00",
+      "source_url": "https://sportsevents365.com/event/395803",
+      "source_group": "bundesliga",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "German Bundesliga (Football (Soccer)) Werder Bremen vs Union Berlin Bremen, Germany - Weserstadion Sun, 10 Jan 2027 15:30 From USD $ 51",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 4,
+        "affiliate_readiness": 4,
+        "geo_fit": 4,
+        "visual_potential": 5,
+        "freshness": 2
+      },
+      "total_score": 24,
+      "recommended": false
+    },
+    {
+      "event_id": "395799",
+      "title": "German Bundesliga (Football (Soccer)) Hamburg SV vs Bayer Leverkusen Hamburg, Germany - Volksparkstadion Sun, 10 Jan 2027 17:30",
+      "event_date": "2027-01-10T17:30:00+00:00",
+      "source_url": "https://sportsevents365.com/event/395799",
+      "source_group": "bundesliga",
+      "source_geo": "EU",
+      "target_markets": [
+        "GB",
+        "EU",
+        "AE",
+        "SA",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "German Bundesliga (Football (Soccer)) Hamburg SV vs Bayer Leverkusen Hamburg, Germany - Volksparkstadion Sun, 10 Jan 2027 17:30 From USD $ 164",
       "scores": {
         "search_intent": 5,
         "popularity": 4,
@@ -3530,6 +3424,32 @@
         "OM"
       ],
       "context_preview": "AFC Asian Cup 2027 (Football (Soccer)) Match 5: Syria vs Kyrgyzstan Riyadh, Saudi Arabia - Kingdom Arena Sat, 09 Jan 2027 19:00 Only a few tickets left From USD $ 328",
+      "scores": {
+        "search_intent": 5,
+        "popularity": 2,
+        "affiliate_readiness": 4,
+        "geo_fit": 5,
+        "visual_potential": 5,
+        "freshness": 2
+      },
+      "total_score": 23,
+      "recommended": false
+    },
+    {
+      "event_id": "391162",
+      "title": "AFC Asian Cup 2027 (Football (Soccer)) Match 7: Australia vs Singapore Al Khobar, Saudi Arabia - Aramco Stadium Sat, 09 Jan 2027 21:00",
+      "event_date": "2027-01-09T21:00:00+00:00",
+      "source_url": "https://sportsevents365.com/event/391162",
+      "source_group": "saudi-arabia",
+      "source_geo": "SA",
+      "target_markets": [
+        "SA",
+        "AE",
+        "QA",
+        "KW",
+        "OM"
+      ],
+      "context_preview": "AFC Asian Cup 2027 (Football (Soccer)) Match 7: Australia vs Singapore Al Khobar, Saudi Arabia - Aramco Stadium Sat, 09 Jan 2027 21:00 Only a few tickets left From USD $ 328",
       "scores": {
         "search_intent": 5,
         "popularity": 2,
